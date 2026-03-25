@@ -1,0 +1,21 @@
+https://www.db-fiddle.com/
+-> escolha o banco
+Mysql 5.7
+
+Schema SQL → onde você cria tabelas
+
+Query SQL → onde você faz consultas
+
+CREATE TABLE usuarios (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  nome VARCHAR(50),
+  idade INT
+);
+
+INSERT INTO usuarios (nome, idade) VALUES
+('Ana', 25),
+('Carlos', 30);
+
+SELECT * FROM usuarios;
+
+DROP TABLE usuarios;
