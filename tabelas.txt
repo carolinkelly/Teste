@@ -19,3 +19,5 @@ INSERT INTO usuarios (nome, idade) VALUES
 SELECT * FROM usuarios;
 
 DROP TABLE usuarios;
+
+Alterei para minha nova branch
